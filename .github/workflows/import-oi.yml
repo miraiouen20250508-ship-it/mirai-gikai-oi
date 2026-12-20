@@ -1,0 +1,34 @@
+name: import-oi
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Unpack and push develop
+        run: |
+          set -eux
+          mkdir -p /tmp/unzip
+          unzip -q oi-site.zip -d /tmp/unzip
+          ls -la /tmp/unzip
+          ls -la /tmp/unzip/repo
+          rm -rf /tmp/unzip/repo/.git
+          for f in /tmp/unzip/repo/.github/workflows/*.yml /tmp/unzip/repo/.github/workflows/*.yaml; do if [ -f "$f" ]; then mv "$f" "/tmp/unzip/repo/$(basename "$f").restore"; fi; done
+          ls -la /tmp/unzip/repo/.github/workflows || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan develop
+          git rm -rf . >/dev/null 2>&1 || true
+          cp -a /tmp/unzip/repo/. .
+          git add -A
+          git status --short | head -n 100
+          git commit -m "Import mirai-gikai-oi site"
+          git push origin develop
+          git checkout main
+          git rm -q oi-site.zip .github/workflows/import-oi.yml
+          git commit -m "Remove temporary import files"
+          git push origin main
