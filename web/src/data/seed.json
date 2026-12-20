@@ -1,0 +1,1130 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "大井町議会の令和8年は、1月・4月・7月の臨時会3回と、3月・6月・9月・11月の定例会4回の計7会期が開催済みで、12月23日に第4回臨時会が開催予定です。\n3月定例会では令和8年度当初予算（一般会計79億4,000万円、全会計127億3,000万円）が、地域活動と多世代がつながる交流拠点づくり基本構想等策定に関する部分を削除する修正案の可決を経て修正可決されました。犯罪被害者等支援条例の制定や、オンラインによる委員会出席を可能にする委員会条例改正も行われ、入札方式及び最低制限価格改定についての請願は不採択でした。\n6月は認定こども園や公共施設統廃合、火山災害対策をめぐる一般質問9人、9月は令和7年度決算6件の認定と特別市制度の法制化に反対する意見書の可決、11月は給与・税条例等の改正と補正予算が中心でした。地区計画の区域内における建築物の制限に関する条例改正（議案第50号）は9月・11月とも継続審査です。\n公式一覧掲載は報告・請願・認定・議員派遣等を含め計80件（議案第50号は9月・11月の両会期に掲載）で、否決・不認定はなく、請願1件が不採択です。議員別賛否は議会だよりに公表されており、確認できた1月臨時会・3月定例会分は賛否数を掲載し、それ以外は次回更新で照合します。一般質問は延べ22人（3月3・6月9・9月8・11月2）で、通告項目を掲載し、答弁要旨は確認できた範囲を今後補います。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年第1回臨時会（1月）",
+      "type": "臨時会",
+      "startDate": "2026-01-20",
+      "endDate": "2026-01-20",
+      "status": "held",
+      "overview": "専決処分の承認と令和7年度一般会計補正予算（第5号）の2件を審議しました。",
+      "bills": [
+        {
+          "id": "2026-01-extra1-1",
+          "number": "議案第1号",
+          "title": "専決処分の承認について（令和7年度大井町一般会計補正予算（第4号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・欠席1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-1rinjigian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「承認」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-01-extra1-2",
+          "number": "議案第2号",
+          "title": "令和7年度大井町一般会計補正予算（第5号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・欠席1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-1rinjigian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-1rinjigian.html"
+      ]
+    },
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第1回定例会（3月）",
+      "type": "定例会",
+      "startDate": "2026-03-03",
+      "endDate": "2026-03-16",
+      "status": "held",
+      "overview": "令和8年度当初予算（一般会計79億4,000万円、全会計127億3,000万円）が、交流拠点づくり基本構想等策定に関する部分を削除する修正案の可決を経て修正可決されました。犯罪被害者等支援条例の制定、オンライン委員会出席を可能にする委員会条例改正も可決。入札方式等に関する請願は不採択でした。一般質問は3人です。",
+      "notes": "一般質問は通告項目を掲載しています。答弁要旨は議会だより・会議録で確認できた範囲を今後の更新で補います。代表質疑の区分は公式一般質問一覧で確認できませんでした。 議員別賛否は議会だよりに公表されていますが、今回確認できたのは1月臨時会・3月定例会分（No.227）です。4月以降の賛否数は次回更新で照合して補います。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "議案第3号",
+          "title": "大井町特定乳児等通園支援事業の運営に関する基準を定める条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "議案第4号",
+          "title": "大井町犯罪被害者等支援条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "犯罪被害者等への支援を定める条例の制定です。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "議案第5号",
+          "title": "大井町課等設置条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "議案第6号",
+          "title": "大井町職員定数条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第7号",
+          "title": "大井町国民健康保険税条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第8号",
+          "title": "大井町介護保険条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第9号",
+          "title": "大井町消防団員等公務災害補償条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第10号",
+          "title": "大井町道の路線の廃止及び認定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第11号",
+          "title": "専決処分の承認について（令和7年度大井町一般会計補正予算（第6号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「承認」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第12号",
+          "title": "令和7年度大井町一般会計補正予算（第7号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成10・反対2（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第13号",
+          "title": "令和7年度大井町国民健康保険特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第14号",
+          "title": "令和7年度大井町後期高齢者医療特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第15号",
+          "title": "令和7年度大井町介護保険特別会計補正予算（第4号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第16号",
+          "title": "令和7年度大井町水道事業会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第17号",
+          "title": "工事請負契約の変更について（総合体育館第1期改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第18号",
+          "title": "令和8年度大井町一般会計予算",
+          "result": "修正部分を除く原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成10・反対2（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "一般会計79億4,000万円。全会計合計127億3,000万円（議会だよりNo.227）。町立認定こども園の建設設計などが盛り込まれました。",
+          "summary": "予算審査特別委員会で、地域活動と多世代がつながる交流拠点づくり基本構想等策定に関する部分を削除する修正案が提出され、修正案が可決されたうえで、修正部分を除く原案が可決されました。",
+          "discussion": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "修正案",
+          "title": "令和8年度大井町一般会計予算に対する修正案（予算審査特別委員会提出）",
+          "result": "修正案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成9・反対3（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "地域活動と多世代がつながる交流拠点づくり基本構想等策定に関する部分を令和8年度一般会計予算から削除する修正案です（議会だよりNo.227）。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第19号",
+          "title": "令和8年度大井町国民健康保険特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "国民健康保険特別会計16億1,000万円（議会だよりNo.227）。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第20号",
+          "title": "令和8年度大井町後期高齢者医療特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "後期高齢者医療特別会計3億8,300万円（議会だよりNo.227）。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第21号",
+          "title": "令和8年度大井町介護保険特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第22号",
+          "title": "令和8年度大井町水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "水道事業会計5億3,100万円（議会だよりNo.227）。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第23号",
+          "title": "令和8年度大井町公共下水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成11・反対1（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第24号",
+          "title": "大井町議会委員会条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成12・反対0（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "オンラインによる委員会出席を可能にする改正です（議会だよりNo.227）。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "請願第1号",
+          "title": "入札方式及び最低制限価格改定についての請願書",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "賛成3・反対9（議長は採決に加わらない。議会だよりNo.227）",
+          "vote": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「不採択」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "報告第1号",
+          "title": "大井町土地開発公社の運営状況報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「報告」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "岡田幸二",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "公共サービス・公共施設統廃合に向けた検討方針について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3situmon.html"
+        },
+        {
+          "member": "和田紀昭",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "自治会加入率の低下と防災における共助の機能について／町道4号線の安全対策について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3situmon.html"
+        },
+        {
+          "member": "大石舞",
+          "faction": "日本共産党",
+          "kind": "一般質問",
+          "topic": "介護事業の充実について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3situmon.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3situmon.html"
+      ]
+    },
+    {
+      "id": "2026-04-extra2",
+      "name": "令和8年第2回臨時会（4月）",
+      "type": "臨時会",
+      "startDate": "2026-04-20",
+      "endDate": "2026-04-20",
+      "status": "held",
+      "overview": "町税条例改正の専決処分の承認と、総合体育館第1期改修工事の契約変更の2件です。",
+      "notes": "議員別賛否は議会だよりに公表されていますが、今回確認できたのは1月臨時会・3月定例会分（No.227）です。4月以降の賛否数は次回更新で照合して補います。",
+      "bills": [
+        {
+          "id": "2026-04-extra2-1",
+          "number": "議案第25号",
+          "title": "専決処分の承認について（大井町税条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-2rinjigian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「承認」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-04-extra2-2",
+          "number": "議案第26号",
+          "title": "工事請負契約の変更について（総合体育館第1期改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-2rinjigian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-2rinjigian.html"
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第2回定例会（6月）",
+      "type": "定例会",
+      "startDate": "2026-06-09",
+      "endDate": "2026-06-11",
+      "status": "held",
+      "overview": "条例改正5件、補正予算4件、人事・契約案件、報告3件などを審議しました。一般質問は9人で、認定こども園、公共施設統廃合、火山災害対策などが問われました。",
+      "notes": "一般質問は通告項目を掲載しています。答弁要旨は議会だより・会議録で確認できた範囲を今後の更新で補います。代表質疑の区分は公式一般質問一覧で確認できませんでした。 議員別賛否は議会だよりに公表されていますが、今回確認できたのは1月臨時会・3月定例会分（No.227）です。4月以降の賛否数は次回更新で照合して補います。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "議案第27号",
+          "title": "大井町印鑑条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "議案第28号",
+          "title": "大井町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び大井町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "議案第29号",
+          "title": "大井町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "議案第30号",
+          "title": "大井町特定乳児等通園支援事業の運営に関する基準を定める条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "議案第31号",
+          "title": "大井町消防団員等公務災害補償条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第32号",
+          "title": "令和8年度大井町一般会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "議案第33号",
+          "title": "令和8年度大井町介護保険特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "議案第34号",
+          "title": "令和8年度大井町水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "議案第35号",
+          "title": "令和8年度大井町公共下水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "議案第36号",
+          "title": "人権擁護委員の推薦について議会の意見を求めること",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「同意」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "議案第37号",
+          "title": "工事請負契約の締結について（令和8年度大井町総合体育館床等改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "議案第38号",
+          "title": "工事請負契約の締結について（令和8年度大井町生涯学習センター舞台照明更新工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "議案第39号",
+          "title": "物品購入契約の締結について（令和8年度職員用パソコン購入）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "議案第40号",
+          "title": "大井町教育委員会教育長の任命について同意を求めること",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「同意」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "報告第2号",
+          "title": "令和7年度大井町一般会計繰越明許費の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「報告」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-16",
+          "number": "報告第3号",
+          "title": "長期継続契約の締結状況報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「報告」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-17",
+          "number": "報告第4号",
+          "title": "大井町土地開発公社の運営状況報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「報告」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-06-regular2-18",
+          "number": "―",
+          "title": "議員派遣の件について",
+          "result": "―",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「―」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "笠井裕太",
+          "faction": "国民民主党",
+          "kind": "一般質問",
+          "topic": "町政運営の総括と今後の町政に対する考えについて",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "黒岩陣太郎",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "放課後児童健全育成の推進について／学校における道徳教育について／自治会活動の支援について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "岡田幸二",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "高齢化の進行による移動手段の確保について／町内の美化について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "清水亜樹",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "富士山及び箱根山の火山災害対策について／地域のつながりづくりと孤独・孤立対策について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "大石舞",
+          "faction": "日本共産党",
+          "kind": "一般質問",
+          "topic": "町立認定こども園計画について／町内3小学校のあり方について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "鈴木磯美",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "公共施設用地に係る借地の現状と町が保有する低未利用地について／役職定年制度について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "諸星光浩",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "火山噴火災害への対策について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "重田有紀",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "認定こども園整備における子どもの最善の利益と住民との合意形成のあり方について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        },
+        {
+          "member": "鈴木武夫",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "公共サービス・公共施設の統廃合について／町内のヤングケアラーについて",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6situmon.html"
+      ]
+    },
+    {
+      "id": "2026-07-extra3",
+      "name": "令和8年第3回臨時会（7月）",
+      "type": "臨時会",
+      "startDate": "2026-07-22",
+      "endDate": "2026-07-22",
+      "status": "held",
+      "overview": "令和8年度一般会計補正予算（第2号）1件を可決しました。",
+      "notes": "議員別賛否は議会だよりに公表されていますが、今回確認できたのは1月臨時会・3月定例会分（No.227）です。4月以降の賛否数は次回更新で照合して補います。",
+      "bills": [
+        {
+          "id": "2026-07-extra3-1",
+          "number": "議案第41号",
+          "title": "令和8年度大井町一般会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3rinjigian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3rinjigian.html"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会（9月）",
+      "type": "定例会",
+      "startDate": "2026-09-11",
+      "endDate": "2026-09-25",
+      "status": "held",
+      "overview": "令和7年度決算6件が全て認定され、特別市制度の法制化に反対する意見書が可決されました。地区計画の建築物制限条例改正は継続審査。9月25日に正副議長の改選と常任委員・議会運営委員の選任が行われました。一般質問は8人です。",
+      "notes": "一般質問は通告項目を掲載しています。答弁要旨は議会だより・会議録で確認できた範囲を今後の更新で補います。代表質疑の区分は公式一般質問一覧で確認できませんでした。 議員別賛否は議会だよりに公表されていますが、今回確認できたのは1月臨時会・3月定例会分（No.227）です。4月以降の賛否数は次回更新で照合して補います。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "議案第42号",
+          "title": "大井町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "議案第43号",
+          "title": "令和8年度大井町一般会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "議案第44号",
+          "title": "令和8年度大井町国民健康保険特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第45号",
+          "title": "令和8年度大井町後期高齢者医療特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第46号",
+          "title": "令和8年度大井町介護保険特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第47号",
+          "title": "大井町教育委員会教育長の任命について同意を求めること",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「同意」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第48号",
+          "title": "大井町教育委員会委員の任命について同意を求めること",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「同意」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第49号",
+          "title": "特別市制度の法制化に反対する意見書について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": null,
+          "vote": "議員提出の意見書です。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第50号",
+          "title": "大井町地区計画の区域内における建物の制限に関する条例の一部を改正する条例について",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": null,
+          "vote": "9月定例会では継続審査となり、11月定例会でも継続審査となりました。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "認定第1号",
+          "title": "決算認定について（令和7年度大井町一般会計）",
+          "result": "原案認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案認定」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "認定第2号",
+          "title": "決算認定について（令和7年度大井町国民健康保険特別会計）",
+          "result": "原案認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案認定」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "認定第3号",
+          "title": "決算認定について（令和7年度大井町後期高齢者医療特別会計）",
+          "result": "原案認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案認定」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "認定第4号",
+          "title": "決算認定について（令和7年度大井町介護保険特別会計）",
+          "result": "原案認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案認定」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "認定第5号",
+          "title": "利益の処分及び決算認定について（令和7年度大井町水道事業会計）",
+          "result": "原案認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案認定」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "認定第6号",
+          "title": "利益の処分及び決算認定について（令和7年度大井町公共下水道事業会計）",
+          "result": "原案認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案認定」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "報告第5号",
+          "title": "健全化判断比率及び資金不足比率の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「報告」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "―",
+          "title": "議員派遣の件について",
+          "result": "―",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「―」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "―",
+          "title": "常任委員の選任について",
+          "result": "―",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「―」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "―",
+          "title": "議会運営委員の選任について",
+          "result": "―",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「―」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "重田有紀",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "投票率向上に向けた取り組みについて／再犯防止計画の策定について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        },
+        {
+          "member": "笠井裕太",
+          "faction": "国民民主党",
+          "kind": "一般質問",
+          "topic": "カスタマーハラスメント対策と職員が安心して働ける環境の確保について／指定管理者制度の検証と選定手続きの透明性について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        },
+        {
+          "member": "大石舞",
+          "faction": "日本共産党",
+          "kind": "一般質問",
+          "topic": "未病いやしの里センター地区の地区計画変更と事業変更が及ぼす住民生活への影響について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        },
+        {
+          "member": "岡田幸二",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "コンプライアンス遵守と組織ガバナンスについて",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        },
+        {
+          "member": "和田紀昭",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "広域避難所における機能の強化について／学校プール開放の充実について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        },
+        {
+          "member": "清水亜樹",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "「ひょうたんの町おおい」を活かしたまちづくりについて／「ともに生きる社会かながわ憲章」の普及啓発について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        },
+        {
+          "member": "牧野一仁",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "中学校教育の方針について／学校体育館空調の進捗状況について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        },
+        {
+          "member": "鈴木武夫",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "教育長に町の学校教育の方針について問う／町の指定管理者制度について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9gian.html",
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-9situmon.html"
+      ]
+    },
+    {
+      "id": "2026-11-regular4",
+      "name": "令和8年第4回定例会（11月）",
+      "type": "定例会",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-25",
+      "status": "held",
+      "overview": "給与・税・消防団などの条例改正と補正予算5件、総合体育館床等改修工事の契約変更を可決しました。地区計画の建築物制限条例改正は引き続き継続審査です。一般質問は2人です。",
+      "notes": "一般質問は通告項目を掲載しています。答弁要旨は議会だより・会議録で確認できた範囲を今後の更新で補います。代表質疑の区分は公式一般質問一覧で確認できませんでした。 11月定例会分の議会だよりは未発行のため、議員別賛否と答弁要旨は公表後に補います。",
+      "bills": [
+        {
+          "id": "2026-11-regular4-1",
+          "number": "議案第50号",
+          "title": "大井町地区計画の区域内における建築物の制限に関する条例の一部を改正する条例について",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": null,
+          "vote": "9月定例会から継続審査が続いています。",
+          "summary": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html"
+        },
+        {
+          "id": "2026-11-regular4-2",
+          "number": "議案第51号",
+          "title": "大井町議会議員及び大井町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-3",
+          "number": "議案第52号",
+          "title": "大井町職員の給与に関する条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-4",
+          "number": "議案第53号",
+          "title": "大井町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-5",
+          "number": "議案第54号",
+          "title": "大井町税条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-6",
+          "number": "議案第55号",
+          "title": "大井町家庭的保育事業等の設備及び運営に関する基準を定める条例及び大井町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-7",
+          "number": "議案第56号",
+          "title": "大井町消防団条例の一部を改正する条例について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-8",
+          "number": "議案第57号",
+          "title": "令和8年度大井町一般会計補正予算（第4号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-9",
+          "number": "議案第58号",
+          "title": "令和8年度大井町国民健康保険特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-10",
+          "number": "議案第59号",
+          "title": "令和8年度大井町介護保険特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-11",
+          "number": "議案第60号",
+          "title": "令和8年度大井町水道事業会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-12",
+          "number": "議案第61号",
+          "title": "令和8年度大井町公共下水道事業会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        },
+        {
+          "id": "2026-11-regular4-13",
+          "number": "議案第62号",
+          "title": "工事請負契約の変更について（大井町総合体育館床等改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+          "summary": "公式議案一覧に掲載された案件です。審議結果は「原案可決」です。詳しい版は公式会議録・議会だよりを確認して順次追加します。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "黒岩陣太郎",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "町税の収納状況と公金の適正管理・運営について／町民の利便性向上に向けた窓口サービスの充実について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11situmon.html"
+        },
+        {
+          "member": "大石舞",
+          "faction": "日本共産党",
+          "kind": "一般質問",
+          "topic": "町立認定こども園整備計画について／就学援助制度の改善について／学校体育館への空調整備について",
+          "sourceUrl": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11situmon.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11gian.html",
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-11situmon.html"
+      ]
+    },
+    {
+      "id": "2026-12-extra4",
+      "name": "令和8年第4回臨時会（12月・開催予定）",
+      "type": "臨時会",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "status": "upcoming",
+      "overview": "令和8年12月23日に開催予定として公式会議日程に掲載されています。開催前のため、議案等の資料は入れていません。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/13/r8-rinji4.html"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "name": "笠井裕太",
+      "faction": "国民民主党"
+    },
+    {
+      "name": "諸星光浩",
+      "faction": "無所属"
+    },
+    {
+      "name": "鈴木武夫",
+      "faction": "無所属"
+    },
+    {
+      "name": "大石舞",
+      "faction": "日本共産党"
+    },
+    {
+      "name": "黒岩陣太郎",
+      "faction": "無所属"
+    },
+    {
+      "name": "重田有紀",
+      "faction": "無所属"
+    },
+    {
+      "name": "和田紀昭",
+      "faction": "無所属"
+    },
+    {
+      "name": "山崎真弘",
+      "faction": "無所属"
+    },
+    {
+      "name": "岡田幸二",
+      "faction": "無所属",
+      "role": "副議長"
+    },
+    {
+      "name": "鈴木磯美",
+      "faction": "無所属"
+    },
+    {
+      "name": "牧野一仁",
+      "faction": "無所属"
+    },
+    {
+      "name": "清水亜樹",
+      "faction": "無所属"
+    },
+    {
+      "name": "伊藤奈穗子",
+      "faction": "公明党",
+      "role": "議長"
+    }
+  ],
+  "memberNote": "定数13人・現員13人（欠員なし、任期満了日は令和10年9月30日）。議長・伊藤奈穗子（公明党）、副議長・岡田幸二（無所属）で、令和8年9月25日からの議会構成として公式サイトに掲載されています。会派・党派は公式議員名簿の表記によります。",
+  "sources": [
+    {
+      "label": "大井町議会 公式サイト",
+      "url": "https://www.town.oi.kanagawa.jp/site/gikai/index-2.html"
+    },
+    {
+      "label": "令和8年議案および結果",
+      "url": "https://www.town.oi.kanagawa.jp/site/gikai/r8-giann-index.html"
+    },
+    {
+      "label": "令和8年一般質問",
+      "url": "https://www.town.oi.kanagawa.jp/site/gikai/r8-situmon-index.html"
+    },
+    {
+      "label": "令和8年会議日程",
+      "url": "https://www.town.oi.kanagawa.jp/site/gikai/r8-nittei.html"
+    },
+    {
+      "label": "令和8年議会だより",
+      "url": "https://www.town.oi.kanagawa.jp/site/gikai/r8-tayori-index.html"
+    },
+    {
+      "label": "町議会議員名簿",
+      "url": "https://www.town.oi.kanagawa.jp/site/gikai/meibo.html"
+    },
+    {
+      "label": "議会の構成（委員会名簿）",
+      "url": "https://www.town.oi.kanagawa.jp/site/gikai/kousei.html"
+    }
+  ]
+}
