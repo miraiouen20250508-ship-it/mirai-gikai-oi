@@ -5,9 +5,9 @@ import type { SiteData } from "./types";
 const data = seed as unknown as SiteData;
 
 describe("seed data", () => {
-  it("令和8年度の会期と開催予定を含む", () => {
+  it("令和8年度の会期を含む（開催予定は資料なし）", () => {
     expect(data.sessions.length).toBeGreaterThanOrEqual(5);
-    expect(data.sessions.some((s) => s.status === "upcoming")).toBe(true);
+    expect(data.sessions.some((s) => s.status === "held")).toBe(true);
     for (const session of data.sessions) {
       if (session.status === "upcoming") {
         expect(session.bills).toHaveLength(0);
@@ -24,6 +24,9 @@ describe("seed data", () => {
       expect(["ready", "pending"]).toContain(bill.detailStatus);
       expect(bill.number).not.toBe("");
       expect(bill.title).not.toBe("");
+      if (bill.sourceUrl) expect(bill.sourceUrl).toMatch(/^https:\/\//);
+      if (bill.vote) expect(bill.vote).not.toMatch(/^https:\/\//);
+      if (bill.summary) expect(bill.summary).not.toMatch(/^https:\/\//);
     }
   });
 
